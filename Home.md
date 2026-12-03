@@ -1,0 +1,1 @@
+Fitatu Data Sync is a personal experiment within My Life in Data. The Google Sheets demo shows synthetic nutrition data with daily, weekly, monthly, quarterly and yearly reports.
