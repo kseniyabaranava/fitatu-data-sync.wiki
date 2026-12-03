@@ -8,6 +8,12 @@ The workbook starts with synthetic records. In a private copy, the first persona
 
 These previews use the current synthetic values and conditional colours from the [demo workbook](Getting-Started). Monthly and yearly figures are daily averages over the corresponding period. A missing value stays blank, and a recorded zero counts toward the average.
 
+### Calorie tracker
+
+The yearly calendar shows 317 logged days in this synthetic example. August is intentionally empty. Each filled square shows how that day's calories compare with its target.
+
+[![Yearly calorie tracker showing 2026 as coloured squares, with August blank](https://raw.githubusercontent.com/wiki/kseniyabaranava/fitatu-data-sync/fitatu-calorie-calendar.jpg)](https://docs.google.com/spreadsheets/d/1PL0aB1B8ivk-yyKZbeHvaZ6jrLDxuoV30VL4bxlWOsI/edit#gid=8121190)
+
 ### Daily
 
 ![Daily report with an example missing day and colour-coded nutrition values](https://raw.githubusercontent.com/wiki/kseniyabaranava/fitatu-data-sync/fitatu-daily-report.png)
