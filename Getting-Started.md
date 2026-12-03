@@ -10,6 +10,6 @@ If you cannot make a copy, you can still browse the original or see the [illustr
 
 ## Use your own diary
 
-For an owner installation, keep the copy private, use provider-approved Fitatu access, and follow [Setup and notifications](Setup-and-notifications). The guide covers the manual path in Sheets and the optional agent-assisted path. The owner supplies credentials through Apps Script Script Properties and approves Google's permissions when prompted. Check **Sync Runs** for a successful import and verify a repeated date range before enabling the daily schedule.
+For an owner installation, keep the copy private and follow [Setup and notifications](Setup-and-notifications). The guide covers the manual path in Sheets and the optional agent-assisted path. The owner supplies credentials through Apps Script Script Properties and approves Google's permissions when prompted. Check **Sync Runs** for a successful import and verify a repeated date range before enabling the daily schedule.
 
 The private real-data run and the public demo are documented in the [Acceptance Record](Acceptance-Record).

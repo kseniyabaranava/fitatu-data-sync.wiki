@@ -17,4 +17,4 @@ Portfolio demo [portfolio-v1.0](https://github.com/kseniyabaranava/fitatu-data-s
 
 Use Chrome and Google Sheets for the [demo and copy workflow](Getting-Started). Follow [Setup and notifications](Setup-and-notifications) for a private Apps Script run. Check Sync Runs, repeat the same date range and verify the reports and inbox where applicable.
 
-The [release checklist](Release-checklist) records the release gate and cleanup steps. Verify source and permission changes before releasing a live integration.
+The [release checklist](Release-checklist) records the verification and cleanup steps. Verify source and permission changes before releasing a live integration.
