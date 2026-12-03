@@ -10,8 +10,8 @@ Use GitHub Releases for accepted versions. Tag the reviewed commit and include l
 - [x] In a fresh private workbook, import a populated diary with the owner session and compare the daily reports with the imported entries.
 - [x] Repeat the real import by timer and verify the imported dates remain unique and the reports match.
 - [x] Install the daily trigger and verify a successful time-driven import in Sync Runs.
-- [ ] Link each implementation issue and PR to requirements and checks. Verify GitHub Actions on the proposed merge.
-- [ ] Review the exact public content and destination, including Git diff, staged and untracked delivery files, reachable history, assets and metadata. Record only synthetic or redacted evidence.
+- [x] Link implementation issues and PRs to requirements and checks in the [Backlog](Backlog). GitHub Actions passed for the merged [v0.2 candidate](https://github.com/kseniyabaranava/fitatu-data-sync/actions/runs/47189401042) and the [documentation move](https://github.com/kseniyabaranava/fitatu-data-sync/actions/runs/47208707132).
+- [x] Review the public repository, Wiki and portfolio release. Check the Git diff, staged and untracked delivery files, reachable history, and both PNG assets and their metadata. The publication scan passed. Public evidence uses synthetic examples and redacted acceptance results.
 
 ## Private Google Sheets acceptance
 
