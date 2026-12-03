@@ -1,6 +1,6 @@
 # Backlog
 
-Use [Issues](https://github.com/kseniyabaranava/fitatu-data-sync/issues) for current status and the [project board](https://github.com/users/kseniyabaranava/projects/4) for dependencies and milestones.
+Use [Issues](https://github.com/kseniyabaranava/fitatu-data-sync/issues) for current status, dependencies and milestones.
 
 | Requirements | Task or defect | Implementation | Verification |
 | --- | --- | --- | --- |
