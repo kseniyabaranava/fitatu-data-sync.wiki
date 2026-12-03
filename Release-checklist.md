@@ -24,9 +24,7 @@ A single disposable workbook passed a clean v0.1 setup and an in-place v0.2 upgr
 
 ### Real-data retest
 
-On 4 December 2026, a fresh authorized session completed the v0.1 first import and timed repeat in a private Google Sheets copy. After an in-place v0.2 upgrade, the ledger still contained seven unique diary dates, all five daily nutrition values matched the imported entries on each date, and both calorie goal settings remained effective. A deliberate failure produced one warning despite a repeat. The subsequent time-driven import fetched real records and delivered one recovery email. Test credentials and triggers were removed afterward.
-
-The provider-access issue remains open for formal authorization of a publicly supported automated sync.
+The private real-data run passed on 4 December 2026. See the [Acceptance Record](Acceptance-Record#results) for the outcome and limits.
 
 ## v0.2 upgrade acceptance
 

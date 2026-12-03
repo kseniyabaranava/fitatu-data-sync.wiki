@@ -20,4 +20,4 @@ I had been logging my food in Fitatu for more than 200 days. As part of My Life 
 - **Check the reports after writing data.** A successful write can still leave a stale report. I added readback and retry coverage for that case. [Historical regression](https://github.com/kseniyabaranava/fitatu-data-sync/issues/15)
 - **Keep the dashboard compact.** The daily view shows calories eaten, calorie goal, protein, fat, carbohydrates and fibre. The weekly through yearly views show daily averages.
 
-[See the workflow and example report](How-it-works) or [open the copyable demo](Home).
+[Open the copyable demo](Getting-Started), [see the workflow](How-it-works), or [read the acceptance record](Acceptance-Record).
