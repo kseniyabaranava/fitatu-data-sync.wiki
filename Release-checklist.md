@@ -38,4 +38,4 @@ The private real-data run passed on 4 December 2026. See the [Acceptance Record]
 - [x] Verify that a native copy opens on synthetic reports, includes both scripts and shows the Fitatu Sync menu.
 - [x] Publish the template link in the portfolio release notes and keep the setup guide and verification record in the Wiki.
 - [x] Remove test triggers and credentials and move disposable Drive copies to the Trash. Preserve the canonical demo.
-- The private Development workbook remains separate from the demo. MAIN was left untouched.
+- [x] The private Development workbook remains separate from the demo. MAIN was left untouched.
