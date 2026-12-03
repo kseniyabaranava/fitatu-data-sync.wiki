@@ -13,7 +13,7 @@
 | FIT-R09 | A reader can follow each released requirement to an issue, PR and verification result. | [#1](https://github.com/kseniyabaranava/fitatu-data-sync/issues/1) · [Backlog](Backlog) |
 | FIT-R10 | Apply dated calorie goal overrides ahead of the default and preserve them when upgrading. | [Upgrade verification](https://github.com/kseniyabaranava/fitatu-data-sync/issues/12) |
 
-The technical private run and the synthetic demo are separate acceptance results. The [live access ticket](https://github.com/kseniyabaranava/fitatu-data-sync/issues/3) records the remaining provider-access check.
+The technical private run and the synthetic demo are separate acceptance results.
 
 ## Historical regressions
 

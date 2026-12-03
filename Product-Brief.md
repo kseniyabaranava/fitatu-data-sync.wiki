@@ -17,4 +17,4 @@ See [Requirements and verification](Requirements-and-verification) for acceptanc
 
 The portfolio release includes a copyable synthetic workbook and daily through yearly nutrition reports, a configurable calorie goal, and conditional formatting. The private implementation imports diary dates, updates prior dates, and records or emails sync outcomes.
 
-A public live setup depends on supported Fitatu access. Calorie goals in the workbook are entered manually. Activity and total energy burn are outside this project's scope.
+Calorie goals in the workbook are entered manually. Activity and total energy burn are outside this project's scope.
