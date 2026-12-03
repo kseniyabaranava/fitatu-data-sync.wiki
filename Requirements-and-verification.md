@@ -10,3 +10,8 @@
 | FIT-R10 | Apply dated calorie goal overrides ahead of the default and preserve them when upgrading. | [Upgrade verification](https://github.com/kseniyabaranava/fitatu-data-sync/issues/12) |
 
 The technical private run and the synthetic demo are separate acceptance results. The [live access ticket](https://github.com/kseniyabaranava/fitatu-data-sync/issues/3) records the remaining provider-access check.
+
+## Historical regressions
+
+- [Stale report after an updated diary](https://github.com/kseniyabaranava/fitatu-data-sync/issues/15). The importer verifies report readback and retry rebuilds reports from saved dates.
+- [Missing source sheet](https://github.com/kseniyabaranava/fitatu-data-sync/issues/16). The [v0.2 candidate](https://github.com/kseniyabaranava/fitatu-data-sync/pull/13) adds tests for rebuilding a missing derived report and preserving existing reports when the underlying day ledger is missing.

@@ -1,4 +1,4 @@
-# v0.1 release checklist
+# Live sync release checklist
 
 Use GitHub Releases for accepted versions. Tag the reviewed commit and include links to the issues, pull requests and verification evidence. Keep the GitHub Projects `Release` field aligned with the corresponding release.
 
@@ -21,7 +21,8 @@ Use GitHub Releases for accepted versions. Tag the reviewed commit and include l
 - [ ] Upgrade both scripts and run the first import. Check that the dated goal and thresholds are retained, the default still applies on other dates, and a known historical gap is recovered without duplicating dates.
 - [ ] With synthetic test data, confirm that a failed historical read is logged separately and does not prevent the recent import from completing.
 - [ ] Run **Enable daily import** twice. Verify one daily trigger and one six-hour health trigger remain.
-- [ ] Confirm delivery of a test email. Verify warning, suppression of a repeat warning on the same diary day and a single recovery notice in a private test copy.
+- [x] In a fresh v0.2 private copy, verify a real import, repeat without duplicate dates, and warning and recovery delivery with time-driven runs.
+- [ ] In a v0.1-to-v0.2 upgrade copy, confirm delivery of a test email. Verify warning, suppression of a repeat warning on the same diary day and a single recovery notice in a private test copy.
 
 ## Final template and cleanup
 
