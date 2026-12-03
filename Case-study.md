@@ -20,4 +20,10 @@ I had been logging my food in Fitatu for more than 200 days. As part of My Life 
 - **Check the reports after writing data.** A successful write can still leave a stale report. I added readback and retry coverage for that case. [Historical regression](https://github.com/kseniyabaranava/fitatu-data-sync/issues/15)
 - **Keep the dashboard compact.** The daily view shows calories eaten, calorie goal, protein, fat, carbohydrates and fibre. The weekly through yearly views show daily averages.
 
+## What I use it for now
+
+I started this out of curiosity. I wanted to see what I could learn from my history once I had it in one place. Now I can open a week that felt unusual, see which days were close to my usual eating pattern, and look at the same dates in my sleep and activity records. The calorie calendar makes it easy to pick a period to look at more closely. The daily report gives me the numbers for that period.
+
+The biggest change is that I can come back to a question without rebuilding the history by hand. I can compare weeks or years, spot a pattern worth looking into, and check which days actually have entries. If I correct a day in Fitatu, the next import carries the change into the reports. That's what I wanted from My Life in Data: a history I can go back to when I get curious about something.
+
 [Open the copyable demo](Getting-Started), [see the workflow](How-it-works), or [read the acceptance record](Acceptance-Record).
