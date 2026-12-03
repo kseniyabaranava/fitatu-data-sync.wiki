@@ -21,6 +21,12 @@ A single disposable workbook passed a clean v0.1 setup and an in-place v0.2 upgr
 
 [PR #13](https://github.com/kseniyabaranava/fitatu-data-sync/pull/13) merged after these checks. A separate [provider-access check](https://github.com/kseniyabaranava/fitatu-data-sync/issues/3) remains open for publishing the live sync.
 
+### Real-data retest
+
+On 4 December 2026, a fresh authorized session completed the v0.1 first import and timed repeat in a private Google Sheets copy. After an in-place v0.2 upgrade, the ledger still contained seven unique diary dates, all five daily nutrition values matched the imported entries on each date, and both calorie goal settings remained effective. A deliberate failure produced one warning despite a repeat. The subsequent time-driven import fetched real records and delivered one recovery email. Test credentials and triggers were removed afterward.
+
+The provider-access issue remains open for formal authorization of a publicly supported automated sync.
+
 ## v0.2 upgrade acceptance
 
 - [ ] In a private v0.1 copy, set a default calorie goal, add a dated override and record the displayed values before upgrading.
