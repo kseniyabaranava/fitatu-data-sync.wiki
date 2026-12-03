@@ -14,4 +14,4 @@ The technical private run and the synthetic demo are separate acceptance results
 ## Historical regressions
 
 - [Stale report after an updated diary](https://github.com/kseniyabaranava/fitatu-data-sync/issues/15). The importer verifies report readback and retry rebuilds reports from saved dates.
-- [Missing source sheet](https://github.com/kseniyabaranava/fitatu-data-sync/issues/16). The [v0.2 candidate](https://github.com/kseniyabaranava/fitatu-data-sync/pull/13) adds tests for rebuilding a missing derived report and preserving existing reports when the underlying day ledger is missing.
+- [Missing source sheet](https://github.com/kseniyabaranava/fitatu-data-sync/issues/16). The [merged v0.2 PR](https://github.com/kseniyabaranava/fitatu-data-sync/pull/13) adds tests for rebuilding a missing derived report and preserving existing reports when the underlying day ledger is missing.

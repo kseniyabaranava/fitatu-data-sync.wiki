@@ -15,6 +15,12 @@ Use GitHub Releases for accepted versions. Tag the reviewed commit and include l
 - [ ] Link each implementation issue and PR to requirements and checks. Verify GitHub Actions on the proposed merge.
 - [ ] Review the exact public content and destination, including Git diff, staged and untracked delivery files, reachable history, assets and metadata. Record only synthetic or redacted evidence.
 
+## Private Google Sheets acceptance
+
+A single disposable workbook passed a clean v0.1 setup and an in-place v0.2 upgrade using synthetic Fitatu responses. The v0.1 timed probe logged success. The upgrade preserved calorie goals and unique diary dates, repaired a historical gap, and installed both recurring triggers. Controlled timed runs delivered one warning and one recovery email. CI covered the 36-hour threshold and missing-ledger safety.
+
+[PR #13](https://github.com/kseniyabaranava/fitatu-data-sync/pull/13) merged after these checks. A separate [provider-access check](https://github.com/kseniyabaranava/fitatu-data-sync/issues/3) remains open for publishing the live sync.
+
 ## v0.2 upgrade acceptance
 
 - [ ] In a private v0.1 copy, set a default calorie goal, add a dated override and record the displayed values before upgrading.
