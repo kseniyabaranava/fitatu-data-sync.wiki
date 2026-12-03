@@ -2,6 +2,8 @@
 
 Use GitHub Releases for accepted versions. Tag the reviewed commit and include links to the issues, pull requests and verification evidence. Keep the GitHub Projects `Release` field aligned with the corresponding release.
 
+The [portfolio demo release](https://github.com/kseniyabaranava/fitatu-data-sync/releases/tag/portfolio-v1.0) is published. The separate v0.1 and v0.2 live-sync release entries remain drafts. The results below record what was tested in the private workbook.
+
 - **v0.1 · Setup and diary sync.** Synthetic snapshot, private owner setup, verified first import and repeat, daily scheduling and duplicate checks.
 - **v0.2 · Goals and sync monitoring.** Report thresholds, missing-run checks and failure or recovery notifications. Confirm the scope against the accepted changes before cutting the tag.
 
@@ -31,6 +33,8 @@ The private real-data run passed on 4 December 2026. See the [Acceptance Record]
 - [x] In the synthetic run, run **Enable daily import** twice. Verify one daily trigger and one six-hour health trigger remain.
 - [x] In a fresh v0.2 private copy, verify a real import, repeat without duplicate dates, and warning and recovery delivery with time-driven runs.
 - [x] In the real-data upgrade copy, verify one warning for two controlled failures and one recovery notice after a successful timed import.
+
+- [x] Run **Send test notification** separately and confirm the test email in the inbox. [Issue #19](https://github.com/kseniyabaranava/fitatu-data-sync/issues/19) · [Acceptance Record](Acceptance-Record#results)
 
 ## Final template and cleanup
 

@@ -11,4 +11,4 @@ Fitatu Data Sync is a personal experiment within My Life in Data. The Google She
 - [How it works](How-it-works) covers the demo, first personal import and daily sync.
 - [Setup and notifications](Setup-and-notifications) covers permissions, configuration and example emails.
 - [Requirements and verification](Requirements-and-verification) connects behavior to issues and checks.
-- [Release checklist](Release-checklist) records the remaining checks for the live sync.
+- [Release checklist](Release-checklist) records the completed verification and the status of the live-sync release candidates.
