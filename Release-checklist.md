@@ -5,7 +5,7 @@ Use GitHub Releases for accepted versions. Tag the reviewed commit and include l
 - **v0.1 · Setup and diary sync.** Synthetic snapshot, private owner setup, verified first import and repeat, daily scheduling and duplicate checks.
 - **v0.2 · Goals and sync monitoring.** Report thresholds, missing-run checks and failure or recovery notifications. Confirm the scope against the accepted changes before cutting the tag.
 
-- [x] Development workbook has separate example data and daily, weekly, monthly, quarterly and yearly reports.
+- [x] The public demo opens with synthetic data and daily, weekly, monthly, quarterly and yearly reports.
 - [x] Synthetic checks cover planned versus eaten values, missing data, a recorded zero, duplicate source identifiers, calendar boundaries and retry after failed writeback.
 - [x] In a fresh private workbook, import a populated diary with the owner session and compare the daily reports with the imported entries.
 - [x] Repeat the real import by timer and verify the imported dates remain unique and the reports match.
@@ -38,4 +38,3 @@ The private real-data run passed on 4 December 2026. See the [Acceptance Record]
 - [x] Verify that a native copy opens on synthetic reports, includes both scripts and shows the Fitatu Sync menu.
 - [x] Publish the template link in the portfolio release notes and keep the setup guide and verification record in the Wiki.
 - [x] Remove test triggers and credentials and move disposable Drive copies to the Trash. Preserve the canonical demo.
-- [x] The private Development workbook remains separate from the demo. MAIN was left untouched.
